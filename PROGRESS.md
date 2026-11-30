@@ -435,7 +435,7 @@ Files not in that list have not been touched since the baseline was set.
 
 ### workshops/by-tech-domain/security/enterprise-automation
 
-- [ ] `workshops/by-tech-domain/security/enterprise-automation/README.md`
+- [x] `workshops/by-tech-domain/security/enterprise-automation/README.md`
 
 ### workshops/by-tech-role
 
