@@ -464,7 +464,7 @@ Files not in that list have not been touched since the baseline was set.
 ### workshops/general
 
 - [ ] `workshops/general/README.ja.md`
-- [ ] `workshops/general/README.md`
+- [x] `workshops/general/README.md`
 
 ### workshops/otterworks
 
