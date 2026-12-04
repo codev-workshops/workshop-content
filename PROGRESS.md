@@ -301,7 +301,7 @@ Files not in that list have not been touched since the baseline was set.
 - [ ] `labs/devops-cicd/README.md`
 - [x] `labs/devops-cicd/ci-failure-resolution.md`
 - [ ] `labs/devops-cicd/cicd-pipeline.md`
-- [ ] `labs/devops-cicd/configuration-management-feature-flags.md`
+- [x] `labs/devops-cicd/configuration-management-feature-flags.md`
 - [x] `labs/devops-cicd/pr-review-automation.md`
 - [ ] `labs/devops-cicd/release-management.md`
 
