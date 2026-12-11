@@ -265,7 +265,7 @@ Files not in that list have not been touched since the baseline was set.
 - [x] `labs/cloud-infrastructure/gitops-argocd-setup.md`
 - [ ] `labs/cloud-infrastructure/iac-translation.md`
 - [x] `labs/cloud-infrastructure/kubernetes-manifest-generation.md`
-- [ ] `labs/cloud-infrastructure/platform-conformant-microservice-decomposition.md`
+- [x] `labs/cloud-infrastructure/platform-conformant-microservice-decomposition.md`
 - [ ] `labs/cloud-infrastructure/terraform-module-extraction.md`
 
 ### labs/compliance-governance
