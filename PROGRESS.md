@@ -233,7 +233,7 @@ Files not in that list have not been touched since the baseline was set.
 ### labs/ai-ml-engineering
 
 - [ ] `labs/ai-ml-engineering/README.md`
-- [ ] `labs/ai-ml-engineering/llm-integration-patterns.md`
+- [x] `labs/ai-ml-engineering/llm-integration-patterns.md`
 - [ ] `labs/ai-ml-engineering/ml-pipeline-setup.md`
 - [ ] `labs/ai-ml-engineering/model-evaluation-testing.md`
 
