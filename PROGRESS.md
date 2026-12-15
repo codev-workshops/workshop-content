@@ -338,7 +338,7 @@ Files not in that list have not been touched since the baseline was set.
 - [x] `labs/security/event-driven-sast-remediation.md`
 - [x] `labs/security/mass-security-backlog-remediation.md`
 - [x] `labs/security/remediate-vulnerabilities.md`
-- [ ] `labs/security/secrets-management-detection.md`
+- [x] `labs/security/secrets-management-detection.md`
 - [x] `labs/security/security-antipatterns.md`
 - [ ] `labs/security/shift-left-security.md`
 - [ ] `labs/security/upgrade-dependencies.md`
