@@ -476,7 +476,7 @@ Files not in that list have not been touched since the baseline was set.
 - [x] `workshops/otterworks/B3-add-observability.md`
 - [ ] `workshops/otterworks/C1-security-sprint.md`
 - [ ] `workshops/otterworks/C2-contract-audit.md`
-- [ ] `workshops/otterworks/C3-test-coverage.md`
+- [x] `workshops/otterworks/C3-test-coverage.md`
 - [ ] `workshops/otterworks/README.md`
 
 ### workshops/otterworks/evaluation_scripts
