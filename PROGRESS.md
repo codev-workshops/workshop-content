@@ -346,7 +346,7 @@ Files not in that list have not been touched since the baseline was set.
 ### labs/technical-documentation
 
 - [ ] `labs/technical-documentation/README.md`
-- [ ] `labs/technical-documentation/api-documentation.md`
+- [x] `labs/technical-documentation/api-documentation.md`
 - [ ] `labs/technical-documentation/changelog-release-notes.md`
 - [ ] `labs/technical-documentation/document-review-automation.md`
 - [x] `labs/technical-documentation/inline-documentation.md`
