@@ -263,10 +263,13 @@ not when the code merely compiles.
 <a id="part-2"></a>
 ## Part 2 — Run the Produced Artifact
 
-Show the feature working end to end against the running service on port `8092`
-using the `local` profile added in Act 1:
+Check out the PR branch Devin created in Act 2 (so your local checkout has both
+the `local` profile and the new statement endpoint), then start
+`core-banking-service` on port `8092`:
 
 ```bash
+git fetch origin
+git checkout <act-2-pr-branch>
 cd core-banking-service
 ./gradlew bootRun --args='--spring.profiles.active=local'
 ```
