@@ -383,7 +383,7 @@ fi
 
 PHASE3_BRANCH="main"            # replace with your Phase 3 PR branch if unmerged
 git fetch origin
-git checkout -B "$PHASE3_BRANCH" "origin/$PHASE3_BRANCH"
+git checkout "$PHASE3_BRANCH" && git pull --ff-only origin "$PHASE3_BRANCH"
 
 cd core-banking-service
 ./gradlew bootRun --args='--spring.profiles.active=local'
