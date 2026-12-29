@@ -42,8 +42,11 @@ Verify the Java 21 toolchain and baseline unit-test gate from the service
 module:
 
 ```bash
-export JAVA_HOME=/usr/lib/jvm/jdk-21.0.2+13
-export PATH="$JAVA_HOME/bin:$PATH"
+# On Devin VMs (blueprint JDK 21); elsewhere ensure JAVA_HOME points to JDK 21
+if [ -d /usr/lib/jvm/jdk-21.0.2+13 ]; then
+  export JAVA_HOME=/usr/lib/jvm/jdk-21.0.2+13
+  export PATH="$JAVA_HOME/bin:$PATH"
+fi
 
 cd core-banking-service
 ./gradlew test            # the verification gate — must be green
@@ -373,12 +376,14 @@ Check out the Phase 3 branch (or your fork's `main` after merging Phase 3) and
 start `core-banking-service` standalone on `127.0.0.1:8092`:
 
 ```bash
-export JAVA_HOME=/usr/lib/jvm/jdk-21.0.2+13
-export PATH="$JAVA_HOME/bin:$PATH"
+if [ -d /usr/lib/jvm/jdk-21.0.2+13 ]; then
+  export JAVA_HOME=/usr/lib/jvm/jdk-21.0.2+13
+  export PATH="$JAVA_HOME/bin:$PATH"
+fi
 
 PHASE3_BRANCH="main"            # replace with your Phase 3 PR branch if unmerged
 git fetch origin
-git checkout "$PHASE3_BRANCH"
+git checkout -B "$PHASE3_BRANCH" "origin/$PHASE3_BRANCH"
 
 cd core-banking-service
 ./gradlew bootRun --args='--spring.profiles.active=local'
